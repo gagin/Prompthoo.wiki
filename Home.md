@@ -6,4 +6,6 @@ Welcome to the Prompthoo wiki!
 
 [[System prompts]]
 
-[[Applications]]
+[[Industrial Applications]]
+
+[[Development tools]]
