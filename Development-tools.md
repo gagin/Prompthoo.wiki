@@ -1,5 +1,7 @@
 # Coding agents
 
+https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
+
 ## [Napkins - opensource wireframe to app conversion agent, based on Llama4](https://github.com/nutlope/napkins)
 From https://github.com/Nutlope/napkins/blob/main/app/api/generateCode/route.ts
 ```
